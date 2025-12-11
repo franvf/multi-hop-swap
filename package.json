@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "@ethersproject/providers": "^5.8.0",
+    "@ethersproject/units": "^5.8.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.5",
+    "@uniswap/router-sdk": "^2.2.0",
+    "@uniswap/sdk-core": "^7.9.0",
+    "@uniswap/smart-order-router": "^4.22.37",
+    "@uniswap/v3-sdk": "^3.26.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "ethers": "^5.7.2",
+    "express": "^5.1.0",
+    "i": "^0.3.7",
+    "npm": "^11.6.4",
+    "tslib": "^2.6.2"
+  }
+}
